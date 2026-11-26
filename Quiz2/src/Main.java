@@ -4,7 +4,7 @@ public class Main
     {
         PlayerLinkedList playerLinkedList = new PlayerLinkedList();
 
-        //making the names into a variable for indexOf and contains
+
         Player mario = new Player(1, "Mario", 100);
         Player link = new Player(2, "Link", 150);
         Player samus = new Player(3, "Samus", 120);
@@ -44,7 +44,7 @@ public class Main
         System.out.println("Link Index: " + playerLinkedList.indexOf(link));
         System.out.println("Mario Index: " + playerLinkedList.indexOf(mario));
 
-        //contains (without the first element)
+
         System.out.println("\nContains Samus? " + playerLinkedList.contains(samus));
         System.out.println("Contains Link? " + playerLinkedList.contains(link));
         System.out.println("Contains Mario? " + playerLinkedList.contains(mario));
