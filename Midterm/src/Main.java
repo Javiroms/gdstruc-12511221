@@ -40,7 +40,7 @@ public class Main
 
             if (command == 0)
             {
-                x = Math.min(x, playerDeck.size()); //can't draw more than what's left
+                x = Math.min(x, playerDeck.size());
                 System.out.println("Command: Draw " + x + " card(s)");
 
                 for (int i = 0; i < x; i++)
@@ -86,7 +86,7 @@ public class Main
 
             round++;
 
-           
+
             if (!playerDeck.isEmpty())
             {
                 System.out.println("Press Enter to continue...");
